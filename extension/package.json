@@ -213,7 +213,7 @@
     "package": "npm run compile && vsce package --out bigo-lens.vsix"
   },
   "dependencies": {
-    "ajv": "^8.17.1"
+    "ajv": "^8.21.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
